@@ -1,0 +1,11 @@
+[
+{
+"name":"Shalika",
+"lan":"python"
+}
+,
+{
+"name" :"Harry",
+"lan" :"JavaScript"
+}
+]
