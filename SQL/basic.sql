@@ -9,3 +9,4 @@ CREATE TABLE students (
 );
 SHOW TABLES;
 DESCRIBE students;
+RENAME TABLE student TO cwh_students;

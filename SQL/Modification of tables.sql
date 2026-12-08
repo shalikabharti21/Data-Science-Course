@@ -1,0 +1,7 @@
+-- RENAME TABLE students TO cwh_students;
+-- DROP TABLES cwh_students;
+-- ALTER TABLE students RENAME COLUMN admission_date TO adm_dt;
+-- ALTER TABLE students  DROP COLUMN adm_dt; 
+-- DESCRIBE students ;
+-- ALTER TABLE students MODIFY COLUMN name varchar(50) default ("")
+-- ALTER TABLE students MODIFY COLUMN name varchar(50) After is_passed;
