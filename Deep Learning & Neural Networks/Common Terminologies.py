@@ -50,3 +50,7 @@ ReLU: Rectified Linear Unit
 Sigmoid: squashes output between 0 and 1
 Tanh: squashes output between -1 and 1
 Perceptrons typically use a step function as the activation, but modern neural nets often use ReLU.'''
+
+
+# Epoch
+# One epoch means one full pass over the entire training dataset. Multiple epochs are used so the model can keep refining its understanding.
