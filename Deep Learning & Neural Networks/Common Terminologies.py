@@ -26,3 +26,7 @@ Number of layers or neurons: How many neurons are in each layer of the network''
 # Learning Rate (η)
 # This controls how much we adjust the weights after each training step.
 # A learning rate that’s too high may overshoot the solution; too low may make training very slow.
+
+# Training
+# This is the process where the model
+#  learns patterns from data by updating weights based on errors between predicted and actual outputs.
