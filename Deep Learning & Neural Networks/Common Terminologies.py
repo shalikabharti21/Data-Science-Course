@@ -39,3 +39,14 @@ Number of layers or neurons: How many neurons are in each layer of the network''
 
 # Inference
 # Inference is when the trained model is used to make predictions on new, unseen data.
+
+
+# Activation Function
+'''This function adds non-linearity to the output of neurons, helping networks model complex patterns.
+
+Common activation functions:
+
+ReLU: Rectified Linear Unit
+Sigmoid: squashes output between 0 and 1
+Tanh: squashes output between -1 and 1
+Perceptrons typically use a step function as the activation, but modern neural nets often use ReLU.'''
