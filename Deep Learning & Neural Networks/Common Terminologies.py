@@ -21,3 +21,8 @@ Number of epochs: How many times the model sees the entire training dataset
 Batch size: How many samples to process before updating weights
 
 Number of layers or neurons: How many neurons are in each layer of the network'''
+
+
+# Learning Rate (η)
+# This controls how much we adjust the weights after each training step.
+# A learning rate that’s too high may overshoot the solution; too low may make training very slow.
