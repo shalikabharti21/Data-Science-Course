@@ -8,3 +8,16 @@
 # Neural Network
 # A neural network is a collection of interconnected layers of perceptrons (neurons). 
 # Each layer transforms its inputs using weights, biases, and activation functions. Deep neural networks have multiple hidden layers and can model complex patterns.
+
+
+
+#Hyperparameters
+'''These are settings we configure before training a model. They are not learned from the data. Examples include:
+
+Learning rate: How much to adjust weights during training
+
+Number of epochs: How many times the model sees the entire training dataset
+
+Batch size: How many samples to process before updating weights
+
+Number of layers or neurons: How many neurons are in each layer of the network'''
