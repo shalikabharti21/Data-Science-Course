@@ -30,3 +30,8 @@ Number of layers or neurons: How many neurons are in each layer of the network''
 # Training
 # This is the process where the model
 #  learns patterns from data by updating weights based on errors between predicted and actual outputs.
+
+
+# Backpropagation
+# Backpropagation is the algorithm used to update weights in a neural network. 
+# It calculates the gradient of the loss function with respect to each weight by applying the chain rule, allowing the model to learn from its mistakes.
