@@ -8,7 +8,7 @@ def home():
 
 @app.route('/about')
 def homemade():
-    return render_template("hi.html") 
+    return render_template("index.html") 
 # if __name__ == '__main__':
    
 @app.route('/contact')
