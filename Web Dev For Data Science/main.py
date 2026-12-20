@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask,render_template
 app = Flask(__name__)
 @app.route('/')
 def home():
@@ -8,7 +8,10 @@ def home():
 
 @app.route('/about')
 def homemade():
-    return 'Hello ,Data Scientist!' 
+    return render_template("hi.html") 
 # if __name__ == '__main__':
    
+@app.route('/contact')
+def contact():
+    return 'Hello this is the contact page ' 
 app.run(debug= True)
